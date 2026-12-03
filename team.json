@@ -186,6 +186,34 @@
       "github": "Ruwais1",
       "linkedin": "https://www.linkedin.com/in/fahad-almidaj",
       "cv_pdf": "cv/fahad-cv.pdf"
+    },
+    {
+      "slug": "hassan",
+      "first": {
+        "ar": "حسن",
+        "en": "Hassan"
+      },
+      "last": {
+        "ar": "Alhuzali",
+        "en": "Alhuzali"
+      },
+      "initial": {
+        "ar": "ح",
+        "en": "H"
+      },
+      "role": {
+        "ar": "مطوّر قواعد بيانات واختبارات",
+        "en": "Database & QA Developer"
+      },
+      "location": {
+        "ar": "الرياض، السعودية",
+        "en": "Riyadh, Saudi Arabia"
+      },
+      "email": "hassan407@proton.me",
+      "phone": "+966532215647",
+      "github": "Hassan-Alhuzali",
+      "linkedin": "https://www.linkedin.com/in/hassan-alhuzali-412686135",
+      "cv_pdf": "cv/hassan-cv.pdf"
     }
   ]
 }
